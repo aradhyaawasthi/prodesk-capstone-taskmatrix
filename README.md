@@ -142,3 +142,9 @@ TaskMatrix includes wireframes for the three core application screens:
 
 **Figma Wireframes:**  
 https://www.figma.com/design/VR5ilRi0EBCjUc5w6kFkqE/TaskMatrix-Wireframes?node-id=0-1&t=xdPlKmI59vT1xFy8-1
+
+## 🧩 System Architecture
+
+The TaskMatrix application follows a frontend-based architecture using React and Vite. The application contains three primary views: Login, Dashboard and Task Details.
+
+![TaskMatrix Architecture](public/taskmatrix-architecture.drawio.png)
