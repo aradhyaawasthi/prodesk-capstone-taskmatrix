@@ -131,3 +131,14 @@ prodesk-capstone-taskmatrix/
 ├── package-lock.json
 ├── README.md
 └── vite.config.js
+
+## 📐 Figma Wireframes
+
+TaskMatrix includes wireframes for the three core application screens:
+
+1. Login
+2. Dashboard
+3. Task Details
+
+**Figma Wireframes:**  
+https://www.figma.com/design/VR5ilRi0EBCjUc5w6kFkqE/TaskMatrix-Wireframes?node-id=0-1&t=xdPlKmI59vT1xFy8-1
